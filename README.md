@@ -2,12 +2,14 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![arXiv](https://img.shields.io/badge/arXiv-2405.17044-b31b1b.svg)](https://arxiv.org/abs/2405.17044)
+[![DOI](https://img.shields.io/badge/DOI-10.1073%2Fpnas.2611349123-blue)](https://doi.org/10.1073/pnas.2611349123)
+
 
 ### How interesting are AI-generated research ideas to experienced human researchers, and how can we improve their quality?
 
 
 📖 <u> Read our paper here: </u>\
-[**Interesting Scientific Idea Generation Using Knowledge Graphs and LLMs: Evaluations with 100 Research Group Leaders**](https://arxiv.org/abs/2405.17044)\
+[**Generating interesting scientific ideas using knowledge graphs and LLMs: Evaluations with 100 research group leaders**](https://doi.org/10.1073/pnas.2611349123)\
 *[Xuemei Gu](mailto:xuemei.gu@mpl.mpg.de), [Mario Krenn](mailto:mario.krenn@mpl.mpg.de)*
 
 <img src="figures/scimuse.jpeg" alt="workflow" width="900"/>
