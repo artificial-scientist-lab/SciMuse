@@ -113,10 +113,15 @@ The repository is organized in the following way.
 ## How to cite
 
 ```
-@article{gu2024generation,
-  title={Interesting Scientific Idea Generation using Knowledge Graphs and LLMs: Evaluations with 100 Research Group Leaders},
-  author={Gu, Xuemei and Krenn, Mario},
-  journal={arXiv:2405.17044},
-  year={2024}
+@article{gu2026scimuse,
+  author  = {Gu, Xuemei and Krenn, Mario},
+  title   = {Generating interesting scientific ideas using knowledge graphs and {LLMs}: Evaluations with 100 research group leaders},
+  journal = {Proceedings of the National Academy of Sciences},
+  year    = {2026},
+  volume  = {123},
+  number  = {46},
+  pages   = {e2611349123},
+  doi     = {10.1073/pnas.2611349123},
+  url     = {https://doi.org/10.1073/pnas.2611349123}
 }
 ```
